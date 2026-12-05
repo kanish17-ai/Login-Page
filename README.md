@@ -21,26 +21,6 @@ After successful login, the application displays a welcome message on the dashbo
 - CSS
 - Vite
 
-## Project Structure
-
-```text
-my-react-app/
-│
-├── public/
-├── src/
-│   ├── assets/
-│   ├── Login_page/
-│   │   └── login.jsx
-│   ├── App.jsx
-│   ├── Card.jsx
-│   ├── Student.jsx
-│   ├── index.css
-│   └── main.jsx
-│
-├── index.html
-├── package.json
-└── README.md
-```
 
 ## Installation and Setup
 
